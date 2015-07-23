@@ -1,6 +1,6 @@
 
-<h2>Installer for the Engines System<h2>
-<h3>How to Use<h3>
+<h2>Installer for the Engines System</h2>
+<h3>How to Use</h3>
 
 For use on a fresh Ubuntu 14.04 or 15.x installation<br>
 While Engines is in a prelease stage we do not recommend installation onto a live system.
