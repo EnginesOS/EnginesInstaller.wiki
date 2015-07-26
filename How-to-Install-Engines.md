@@ -19,7 +19,8 @@ The total download is about 2.GB
 
 Once finished the installer will present a url to open to configure the installation.
 The user name and password combination for the initial login is admin:password
-
+<b>
+<b>Please use chrome when accessing the management, (for the time being) as there are problems with some java scripts in the Management Interface.<b>
 <h3>Configuration</h3>
 
  
