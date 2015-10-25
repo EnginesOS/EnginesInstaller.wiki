@@ -10,7 +10,7 @@ git clone https://github.com/EnginesOS/EnginesInstaller
 
 cd EnginesInstaller
 
-sudo  ./install_engines.sh alpha
+sudo  ./install_engines.sh  beta-rc
 </pre>
 
 
@@ -69,7 +69,7 @@ The user name and password combination for the initial login is admin:password
     
   <h4>Ports</h4>
 
-If you are installing Engines remotely you will need atleast port 10443 publicly acessible to access the management interface<br>
+If you are installing Engines remotely you will need atleast port 10443 publicly accessible to access the management interface<br>
 
  <b>RequiredPorts</b>
  <li>Management Interface 10443/TCP
